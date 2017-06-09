@@ -1,1 +1,1 @@
-Spanish version - English Version
+[Spanish version](https://github.com/CarlosLongarela/CL-WP-Info/wiki/%C2%A1Bienvenido-a-la-wiki-de-CL-WP-Info!) - English Version
